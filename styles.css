@@ -78,3 +78,22 @@ body {
     margin-top: 20px;
     font-size: 14px;
 }
+
+/* Contact links */
+.contact a, footer a, p a {
+    color: inherit;
+    font-weight: bold;
+}
+
+/* Small screens: show service images two per row */
+@media (max-width: 600px) {
+    .service-images {
+        flex-wrap: wrap;
+    }
+    .image-box {
+        width: calc(50% - 5px);
+    }
+    .header h1 {
+        font-size: 26px;
+    }
+}
